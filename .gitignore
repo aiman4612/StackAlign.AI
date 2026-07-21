@@ -1,0 +1,30 @@
+# Python Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables & API Keys
+.env
+*.env
+
+# Python Cache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js / Frontend Dependencies & Builds
+node_modules/
+dist/
+build/
+.DS_Store
+
+# Documentation & Internal Folders
+Documentation/
+documentation/
+docs/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
