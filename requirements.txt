@@ -1,0 +1,16 @@
+# Web API Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Data Science & Ingestion
+pandas
+requests
+
+# AI Multi-Agent & RAG
+llama-index-core
+llama-index-llms-openai
+
+# Configuration & Utilities
+python-dotenv
